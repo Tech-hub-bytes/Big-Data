@@ -3,7 +3,7 @@ from pyspark.sql import SparkSession
 from pyspark.streaming import StreamingContext
 from pyspark import SparkContext
 
-# Twitter API credentials123
+# Twitter API credentials
 API_KEY = ""
 API_SECRET = ""
 ACCESS_TOKEN = ""
